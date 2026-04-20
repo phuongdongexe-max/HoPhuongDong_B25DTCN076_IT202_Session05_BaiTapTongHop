@@ -51,3 +51,7 @@ WHERE
         note LIKE '%gấp%' 
         OR user_id IS NULL
     );
+
+ORDER BY total_amount DESC
+LIMIT 20 OFFSET 40; 
+-- OFFSET 40 = (Trang 3 - 1) * 20 dòng mỗi trang
